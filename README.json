@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T11:22:26Z",
-            "open_issues": 116,
+            "open_issues": 117,
             "owner": "tailwindlabs",
             "repo": "tailwindcss",
-            "stars": 98857,
+            "stars": 98886,
             "topics": [
               "css",
               "css-framework",
@@ -45,10 +45,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-04-13T16:12:31Z",
-            "open_issues": 127,
+            "open_issues": 128,
             "owner": "tailwindlabs",
             "repo": "headlessui",
-            "stars": 28854,
+            "stars": 28853,
             "topics": [
               "a11y",
               "accessibility",
@@ -166,7 +166,7 @@
             "open_issues": 43,
             "owner": "rogden",
             "repo": "tailwind-config-viewer",
-            "stars": 2209,
+            "stars": 2210,
             "topics": [
               "tailwind",
               "tailwind-css",
@@ -188,7 +188,7 @@
             "id": 179467298,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T12:02:15Z",
+            "last_commit": "2026-11-28T18:52:00Z",
             "open_issues": 29,
             "owner": "nuxt-modules",
             "repo": "tailwindcss",
@@ -335,7 +335,7 @@
             "open_issues": 69,
             "owner": "saadeghi",
             "repo": "daisyui",
-            "stars": 43032,
+            "stars": 43046,
             "topics": [
               "component",
               "component-library",
@@ -377,7 +377,7 @@
             "open_issues": 16,
             "owner": "themesberg",
             "repo": "flowbite-admin-dashboard",
-            "stars": 2896,
+            "stars": 2897,
             "topics": [
               "admin-dashboard",
               "charts",
@@ -480,7 +480,7 @@
             "open_issues": 1,
             "owner": "justboil",
             "repo": "admin-one-react-tailwind",
-            "stars": 587,
+            "stars": 586,
             "topics": [
               "dashboard",
               "nextjs",
@@ -636,7 +636,7 @@
             "open_issues": 14,
             "owner": "tailwindlabs",
             "repo": "tailwindcss-typography",
-            "stars": 6491,
+            "stars": 6490,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.341Z"
@@ -922,13 +922,13 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Hit-slop utilities for Tailwind CSS v4 — invisible expanded touch targets, like React Native hitSlop. Pure CSS, zero JS.",
+            "description": "Hit-slop utilities for Tailwind CSS v4: invisible expanded touch targets, like React Native hitSlop, in pure CSS.",
             "homepage": "https://hitslop.ilkerbalcilar.com",
             "id": 1258356437,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:55:13Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T01:13:48Z",
+            "open_issues": 0,
             "owner": "Jubstaaa",
             "repo": "tailwind-hitslop",
             "stars": 11,
@@ -949,7 +949,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:10:04.762Z",
+    "last_updated": "2026-11-29T03:11:51.338Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Awesome things related to Tailwind CSS",
@@ -961,7 +961,7 @@
       "open_issues": 1,
       "owner": "aniftyco",
       "repo": "awesome-tailwindcss",
-      "stars": 15236,
+      "stars": 15237,
       "topics": [
         "apps",
         "awesome",
