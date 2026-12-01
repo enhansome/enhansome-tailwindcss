@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T11:22:26Z",
-            "open_issues": 117,
+            "open_issues": 121,
             "owner": "tailwindlabs",
             "repo": "tailwindcss",
-            "stars": 98966,
+            "stars": 99042,
             "topics": [
               "css",
               "css-framework",
@@ -45,10 +45,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-04-13T16:12:31Z",
-            "open_issues": 129,
+            "open_issues": 130,
             "owner": "tailwindlabs",
             "repo": "headlessui",
-            "stars": 28855,
+            "stars": 28854,
             "topics": [
               "a11y",
               "accessibility",
@@ -145,7 +145,7 @@
             "open_issues": 27,
             "owner": "tailwindlabs",
             "repo": "prettier-plugin-tailwindcss",
-            "stars": 7128,
+            "stars": 7129,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.341Z"
@@ -166,7 +166,7 @@
             "open_issues": 43,
             "owner": "rogden",
             "repo": "tailwind-config-viewer",
-            "stars": 2210,
+            "stars": 2209,
             "topics": [
               "tailwind",
               "tailwind-css",
@@ -188,11 +188,11 @@
             "id": 179467298,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:52:00Z",
+            "last_commit": "2026-11-30T19:20:30Z",
             "open_issues": 29,
             "owner": "nuxt-modules",
             "repo": "tailwindcss",
-            "stars": 1868,
+            "stars": 1867,
             "topics": [
               "nuxt",
               "nuxt-module",
@@ -218,7 +218,7 @@
             "open_issues": 7,
             "owner": "rails",
             "repo": "tailwindcss-rails",
-            "stars": 1581,
+            "stars": 1580,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.341Z"
@@ -335,7 +335,7 @@
             "open_issues": 69,
             "owner": "saadeghi",
             "repo": "daisyui",
-            "stars": 43050,
+            "stars": 43060,
             "topics": [
               "component",
               "component-library",
@@ -377,7 +377,7 @@
             "open_issues": 16,
             "owner": "themesberg",
             "repo": "flowbite-admin-dashboard",
-            "stars": 2897,
+            "stars": 2898,
             "topics": [
               "admin-dashboard",
               "charts",
@@ -411,7 +411,7 @@
             "open_issues": 33,
             "owner": "justboil",
             "repo": "admin-one-vue-tailwind",
-            "stars": 2468,
+            "stars": 2467,
             "topics": [
               "dashboard",
               "tailwind",
@@ -811,7 +811,7 @@
             "id": 286581041,
             "language": "TypeScript",
             "license": "ISC",
-            "last_commit": "2026-11-25T19:04:41Z",
+            "last_commit": "2026-11-30T12:07:52Z",
             "open_issues": 15,
             "owner": "stormwarning",
             "repo": "tailwindcss-capsize",
@@ -839,7 +839,7 @@
             "id": 1271845704,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-23T05:37:48Z",
+            "last_commit": "2026-12-01T06:58:10Z",
             "open_issues": 0,
             "owner": "petekp",
             "repo": "tw-fade",
@@ -874,8 +874,8 @@
             "id": 787317364,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-10T05:53:34Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-01T06:07:27Z",
+            "open_issues": 4,
             "owner": "TheNaubit",
             "repo": "tailwind-dot-grid-backgrounds",
             "stars": 42,
@@ -927,7 +927,7 @@
             "id": 1258356437,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:08:00Z",
+            "last_commit": "2026-11-30T17:13:18Z",
             "open_issues": 0,
             "owner": "Jubstaaa",
             "repo": "tailwind-hitslop",
@@ -949,7 +949,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:40:04.975Z",
+    "last_updated": "2026-12-01T11:08:53.019Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Awesome things related to Tailwind CSS",
@@ -961,7 +961,7 @@
       "open_issues": 0,
       "owner": "aniftyco",
       "repo": "awesome-tailwindcss",
-      "stars": 15240,
+      "stars": 15239,
       "topics": [
         "apps",
         "awesome",
